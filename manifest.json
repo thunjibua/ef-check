@@ -1,0 +1,17 @@
+{
+  "name": "EF-Check - Educational Fee Verification Information System",
+  "short_name": "EF-Check",
+  "description": "ระบบสารสนเทศตรวจสอบค่าเทอม",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0F6B43",
+  "theme_color": "#0F6B43",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
